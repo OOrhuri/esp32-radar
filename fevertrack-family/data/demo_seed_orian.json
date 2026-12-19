@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0.0",
+  "demo_episode": {
+    "family_name": "משפחת חורי (דוגמה)",
+    "child": { "name": "אוריאן", "weight_kg": null, "birth_year": null },
+    "episode": {
+      "title": "שפעת - דצמבר 2026",
+      "started_at": "2026-12-16T19:01:00+02:00",
+      "status": "active",
+      "drug_rules": {
+        "ibuprofen": { "brand_he": "נורופן", "color": "#DC2626", "min_interval_hours": 6, "preferred_interval_hours": 8, "max_doses_per_24h": 3 },
+        "paracetamol": { "brand_he": "נובימול", "color": "#0284C7", "min_interval_hours": 6, "preferred_interval_hours": 8, "max_doses_per_24h": 4 }
+      }
+    },
+    "readings": [
+      { "id": "r01", "timestamp": "2026-12-16T19:01:00+02:00", "temps": [38.9, 39.3], "max_temp": 39.3, "note": "תחילת חום" },
+      { "id": "r02", "timestamp": "2026-12-16T20:29:00+02:00", "temps": [38.0, 37.8], "max_temp": 38.0, "note": "" },
+      { "id": "r03", "timestamp": "2026-12-16T23:09:00+02:00", "temps": [37.7], "max_temp": 37.7, "note": "" },
+      { "id": "r04", "timestamp": "2026-12-17T01:00:00+02:00", "temps": [39.3, 40.0], "max_temp": 40.0, "note": "שיא חום" },
+      { "id": "r05", "timestamp": "2026-12-17T02:55:00+02:00", "temps": [38.0, 38.3], "max_temp": 38.3, "note": "" },
+      { "id": "r06", "timestamp": "2026-12-17T04:54:00+02:00", "temps": [38.2, 38.5], "max_temp": 38.5, "note": "" },
+      { "id": "r07", "timestamp": "2026-12-17T06:18:00+02:00", "temps": [39.5], "max_temp": 39.5, "note": "בחילה ותחושת הקאה" },
+      { "id": "r08", "timestamp": "2026-12-17T07:06:00+02:00", "temps": [37.8], "max_temp": 37.8, "note": "" },
+      { "id": "r09", "timestamp": "2026-12-17T07:36:00+02:00", "temps": [39.1], "max_temp": 39.1, "note": "" },
+      { "id": "r10", "timestamp": "2026-12-17T08:35:00+02:00", "temps": [38.8, 39.0], "max_temp": 39.0, "note": "" },
+      { "id": "r11", "timestamp": "2026-12-17T09:34:00+02:00", "temps": [38.3, 37.9], "max_temp": 38.3, "note": "מצב כללי טוב" },
+      { "id": "r12", "timestamp": "2026-12-17T10:44:00+02:00", "temps": [38.2], "max_temp": 38.2, "note": "" },
+      { "id": "r13", "timestamp": "2026-12-17T11:40:00+02:00", "temps": [38.6], "max_temp": 38.6, "note": "" },
+      { "id": "r14", "timestamp": "2026-12-17T12:26:00+02:00", "temps": [39.2, 38.7], "max_temp": 39.2, "note": "אחרי מקלחת" },
+      { "id": "r15", "timestamp": "2026-12-17T13:55:00+02:00", "temps": [37.2, 37.9], "max_temp": 37.9, "note": "אחרי רופאה - כנראה שפעת, לא סטרפ" },
+      { "id": "r16", "timestamp": "2026-12-17T16:29:00+02:00", "temps": [38.4, 38.2], "max_temp": 38.4, "note": "" },
+      { "id": "r17", "timestamp": "2026-12-17T17:33:00+02:00", "temps": [39.2], "max_temp": 39.2, "note": "" },
+      { "id": "r18", "timestamp": "2026-12-17T18:31:00+02:00", "temps": [38.8], "max_temp": 38.8, "note": "" },
+      { "id": "r19", "timestamp": "2026-12-17T19:43:00+02:00", "temps": [37.7, 38.0], "max_temp": 38.0, "note": "" },
+      { "id": "r20", "timestamp": "2026-12-17T20:36:00+02:00", "temps": [37.5], "max_temp": 37.5, "note": "" },
+      { "id": "r21", "timestamp": "2026-12-17T22:19:00+02:00", "temps": [37.1], "max_temp": 37.1, "note": "" },
+      { "id": "r22", "timestamp": "2026-12-17T23:24:00+02:00", "temps": [38.4], "max_temp": 38.4, "note": "" },
+      { "id": "r23", "timestamp": "2026-12-18T00:31:00+02:00", "temps": [39.3], "max_temp": 39.3, "note": "" },
+      { "id": "r24", "timestamp": "2026-12-18T03:13:00+02:00", "temps": [37.7], "max_temp": 37.7, "note": "" },
+      { "id": "r25", "timestamp": "2026-12-18T04:14:00+02:00", "temps": [38.1], "max_temp": 38.1, "note": "" },
+      { "id": "r26", "timestamp": "2026-12-18T05:52:00+02:00", "temps": [39.3], "max_temp": 39.3, "note": "" },
+      { "id": "r27", "timestamp": "2026-12-18T07:23:00+02:00", "temps": [38.8], "max_temp": 38.8, "note": "" },
+      { "id": "r28", "timestamp": "2026-12-18T08:38:00+02:00", "temps": [38.0], "max_temp": 38.0, "note": "" },
+      { "id": "r29", "timestamp": "2026-12-18T09:28:00+02:00", "temps": [39.0, 38.9], "max_temp": 39.0, "note": "קמה עם חיוך, מצוננת מעט" },
+      { "id": "r30", "timestamp": "2026-12-18T10:17:00+02:00", "temps": [37.6, 37.2], "max_temp": 37.6, "note": "" },
+      { "id": "r31", "timestamp": "2026-12-18T12:12:00+02:00", "temps": [37.1, 37.5], "max_temp": 37.5, "note": "" },
+      { "id": "r32", "timestamp": "2026-12-18T12:49:00+02:00", "temps": [36.7], "max_temp": 36.7, "note": "המדידה הנמוכה ביותר" },
+      { "id": "r33", "timestamp": "2026-12-18T15:37:00+02:00", "temps": [38.2], "max_temp": 38.2, "note": "" },
+      { "id": "r34", "timestamp": "2026-12-18T17:49:00+02:00", "temps": [37.1, 37.7], "max_temp": 37.7, "note": "" },
+      { "id": "r35", "timestamp": "2026-12-18T20:23:00+02:00", "temps": [38.2, 38.1], "max_temp": 38.2, "note": "" },
+      { "id": "r36", "timestamp": "2026-12-18T21:30:00+02:00", "temps": [38.5], "max_temp": 38.5, "note": "" },
+      { "id": "r37", "timestamp": "2026-12-18T23:14:00+02:00", "temps": [39.3], "max_temp": 39.3, "note": "" },
+      { "id": "r38", "timestamp": "2026-12-19T00:31:00+02:00", "temps": [38.3], "max_temp": 38.3, "note": "" },
+      { "id": "r39", "timestamp": "2026-12-19T02:32:00+02:00", "temps": [36.8], "max_temp": 36.8, "note": "" },
+      { "id": "r40", "timestamp": "2026-12-19T06:18:00+02:00", "temps": [36.8], "max_temp": 36.8, "note": "" },
+      { "id": "r41", "timestamp": "2026-12-19T09:03:00+02:00", "temps": [37.7, 37.8], "max_temp": 37.8, "note": "" },
+      { "id": "r42", "timestamp": "2026-12-19T10:31:00+02:00", "temps": [37.5, 37.9], "max_temp": 37.9, "note": "" },
+      { "id": "r43", "timestamp": "2026-12-19T12:30:00+02:00", "temps": [38.8, 38.4], "max_temp": 38.8, "note": "" },
+      { "id": "r44", "timestamp": "2026-12-19T12:51:00+02:00", "temps": [38.8], "max_temp": 38.8, "note": "" },
+      { "id": "r45", "timestamp": "2026-12-19T14:18:00+02:00", "temps": [38.5], "max_temp": 38.5, "note": "" }
+    ],
+    "medications": [
+      { "id": "m01", "timestamp": "2026-12-16T19:03:00+02:00", "drug_type": "ibuprofen", "brand_he": "נורופן", "dose_ml": null },
+      { "id": "m02", "timestamp": "2026-12-17T01:00:00+02:00", "drug_type": "ibuprofen", "brand_he": "נורופן", "dose_ml": null },
+      { "id": "m03", "timestamp": "2026-12-17T07:36:00+02:00", "drug_type": "ibuprofen", "brand_he": "נורופן", "dose_ml": null },
+      { "id": "m04", "timestamp": "2026-12-17T12:28:00+02:00", "drug_type": "paracetamol", "brand_he": "נובימול", "dose_ml": null },
+      { "id": "m05", "timestamp": "2026-12-17T17:33:00+02:00", "drug_type": "ibuprofen", "brand_he": "נורופן", "dose_ml": null },
+      { "id": "m06", "timestamp": "2026-12-18T00:31:00+02:00", "drug_type": "ibuprofen", "brand_he": "נורופן", "dose_ml": null },
+      { "id": "m07", "timestamp": "2026-12-18T05:52:00+02:00", "drug_type": "paracetamol", "brand_he": "נובימול", "dose_ml": null },
+      { "id": "m08", "timestamp": "2026-12-18T09:37:00+02:00", "drug_type": "ibuprofen", "brand_he": "נורופן", "dose_ml": null },
+      { "id": "m09", "timestamp": "2026-12-18T15:37:00+02:00", "drug_type": "ibuprofen", "brand_he": "נורופן", "dose_ml": null },
+      { "id": "m10", "timestamp": "2026-12-18T23:14:00+02:00", "drug_type": "ibuprofen", "brand_he": "נורופן", "dose_ml": null }
+    ],
+    "events": [
+      { "id": "e01", "timestamp": "2026-12-17T12:45:00+02:00", "event_type": "doctor_visit", "title": "ביקור אצל רופאת הילדים (ד״ר שרה)", "note": "הערכה: כנראה שפעת, נשלל סטרפ" }
+    ],
+    "expected_analytics_for_tests": {
+      "reading_count": 45,
+      "medication_count": 10,
+      "ibuprofen_count": 8,
+      "paracetamol_count": 2,
+      "peak_temp": 40.0,
+      "min_temp": 36.7,
+      "ols_start_temp": 38.68,
+      "ols_end_temp": 37.93,
+      "ols_slope_per_24h": -0.27
+    }
+  }
+}

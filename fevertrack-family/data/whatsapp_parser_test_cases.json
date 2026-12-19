@@ -1,0 +1,12 @@
+[
+  { "name": "whatsapp_android_bracket_single", "input": "[12/19, 14:18] תאירילוש: 38.5", "expected": { "readings": [{ "time": "14:18", "date_md": "12/19", "temps": [38.5] }], "medications": [] } },
+  { "name": "whatsapp_double_reading_multiline", "input": "[12/19, 09:03] תאירילוש: 37.7\n37.8", "expected": { "readings": [{ "time": "09:03", "date_md": "12/19", "temps": [37.7, 37.8] }], "medications": [] } },
+  { "name": "whatsapp_export_format_with_med", "input": "12/17/26, 01:00 - תאירילוש: 39.3\n40\nנורופן", "expected": { "readings": [{ "time": "01:00", "temps": [39.3, 40.0] }], "medications": [{ "time": "01:00", "drug_type": "ibuprofen" }] } },
+  { "name": "whatsapp_inline_med_and_temp", "input": "12/18/26, 05:52 - תאירילוש: 39.3 נובימול", "expected": { "readings": [{ "time": "05:52", "temps": [39.3] }], "medications": [{ "time": "05:52", "drug_type": "paracetamol" }] } },
+  { "name": "free_text_with_typo_nurofen", "input": "עכשיו 38.2 נותנים נירופן", "expected": { "readings": [{ "temps": [38.2] }], "medications": [{ "drug_type": "ibuprofen" }] } },
+  { "name": "free_text_two_times_and_double_readings", "input": "ב 17:50\n37.1\n37.7\n\nועכשיו 38.1\n38.2", "expected": { "readings": [{ "time": "17:50", "temps": [37.1, 37.7] }, { "temps": [38.1, 38.2] }], "medications": [] } },
+  { "name": "ignore_non_temperature_numbers", "input": "12/17/26, 16:26 - תאירילוש: חישוב ל40 שקיות הפתעה\n4 חבילות של 10", "expected": { "readings": [], "medications": [] } },
+  { "name": "ignore_future_discussion_not_given", "input": "12/17/26, 06:25 - Orhay: סבבה. נורופן שוב מותר רק אחרי 7 נתת ב 1", "expected": { "readings": [], "medications": [], "note": "Should flag as ambiguous/not-given rather than auto-logging a dose" } },
+  { "name": "ignore_price_or_time_as_temp", "input": "21.30\n38.5", "expected": { "readings": [{ "time": "21:30", "temps": [38.5] }], "medications": [] } },
+  { "name": "med_synonyms_hebrew", "input": "18:10 39.1 אקמולי 5 מל", "expected": { "readings": [{ "time": "18:10", "temps": [39.1] }], "medications": [{ "time": "18:10", "drug_type": "paracetamol", "dose_ml": 5.0 }] } }
+]
